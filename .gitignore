@@ -2,18 +2,25 @@
 __pycache__/
 *.py[cod]
 
-# Virtual Environment
-venv/
-.env
-
 # Jupyter
 .ipynb_checkpoints/
+.virtual_documents/
 
 # VS Code
 .vscode/
 
+# Anaconda
+anaconda_projects/
+
+# Database
+*.db
+
 # Trained Models
 *.pkl
 
-# Output Files
+# Generated Files
 output.csv
+
+# Environment
+.env
+venv/
